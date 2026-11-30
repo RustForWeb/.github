@@ -91,7 +91,7 @@ jobs:
               uses: cargo-bins/cargo-binstall@5885714d0a40a14b2535c6ffc051fd8e49aa9665 # v1.27.0
 
             - name: Install crates
-              run: cargo binstall --force -y cargo-sort@2.1.4
+              run: cargo binstall --force -y cargo-sort@2.1.5
 
             - name: Check manifest formatting
               run: cargo sort --workspace --check
