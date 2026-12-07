@@ -119,7 +119,7 @@ jobs:
               uses: cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536 # v1.29.0
 
             - name: Install crates
-              run: cargo binstall --force -y cargo-deny@0.22.0 cargo-machete@0.10.1
+              run: cargo binstall --force -y cargo-deny@0.22.2 cargo-machete@0.10.1
 
             - name: Check dependencies
               run: cargo deny check
