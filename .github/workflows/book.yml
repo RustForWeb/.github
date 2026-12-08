@@ -51,7 +51,10 @@ jobs:
               run: cargo build ${{ inputs.build-options }}
 
             - name: Run tests
-              run: mdbook test -L ../target/debug/deps
+              run: |
+                  LIBS=$(printf '%s,' ../target/debug ../target/debug/build/*/*/out)
+                  mdbook test -L "${LIBS%,}"
+              shell: bash
               working-directory: book
 
     build:
