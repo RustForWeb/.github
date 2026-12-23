@@ -9,7 +9,7 @@
     "scripts": {},
     "devDependencies": {
         "prettier": "^3.5.3",
-        "renovate": "^45.16.2"
+        "renovate": "^45.49.6"
     },
     "engines": {
         "node": ">=24"
