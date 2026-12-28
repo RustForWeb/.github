@@ -71,7 +71,7 @@ jobs:
 
             - name: Install Cargo Binary Install
               if: ${{ inputs.bump-rust }}
-              uses: cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536 # v1.29.0
+              uses: cargo-bins/cargo-binstall@7798e8ee46eeeed4ee36147331e6e758adb40222 # v1.31.0
 
             - name: Install crates
               if: ${{ inputs.bump-rust }}
